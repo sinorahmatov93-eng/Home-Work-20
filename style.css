@@ -8,6 +8,143 @@
     background-color: black;
     color: white;
     padding: 10px;
-    width: 2000px;
+    width: 1890px;
 }
 
+.box5{
+    background-image: url(./image.png);
+    background-repeat: no-repeat;
+    width: 1000px;
+}
+
+.box6{
+    text-align: center;
+}
+
+.box7{
+    background-color: black;
+    color: white;
+    display: inline-block;
+    margin: 20px;
+}
+
+.box8{
+    margin: 10px;
+}
+
+.box9{
+    margin: 20px;
+}
+
+.box10{
+   display: flex;justify-content: center;
+}
+
+.box11{
+    margin-left: 500px;
+}
+
+.box12{
+    margin: 10px;
+}
+
+.box14{
+    background-color: black;
+    color: white;
+    display: inline-block;
+    padding: 10px;
+    text-align: center;
+}
+
+.box13{
+    text-align: center;
+}
+
+.box15{
+    display: flex;
+    gap: 20px;
+    text-align: center;
+} 
+
+.box16{
+    margin: 10px;
+}
+
+.box17{
+    color: grey;
+}
+
+.box18{
+    margin: 20px;
+}
+
+.box19{
+    color: grey;
+}
+
+.box16{
+    text-align: center;
+}
+
+.box20{
+    margin: 20px;
+}
+
+.box21{
+    color: grey;
+}
+
+.box22{
+    margin: 20px;
+}
+
+.box23{
+    color: grey;
+}
+
+.box24{
+    margin: 20px;
+}
+
+.box25{
+    color: grey;
+}
+
+.box26{
+    display: flex;
+    justify-content: center;
+}
+
+.box28{
+    background-color: black;
+    color: white;
+    display: inline-block;
+    padding: 10px;
+}
+
+.box27{
+    text-align: center;
+    margin: 10px;
+}
+
+.box29{
+    margin-right: 650px;
+}
+
+.box30{
+    width: 910px;
+}
+
+.box31{
+    background-color: black;
+    color: white;
+}
+
+.box32{
+    margin: 20px;
+}
+
+.box33{
+    background-color: grey;
+    padding: 50px;
+}
